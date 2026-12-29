@@ -1,7 +1,7 @@
 {
   "name": "expenses-api",
   "version": "0.0.1",
-  "description": "",
+  "description": "REST API to record personal expenses",
   "author": "",
   "private": true,
   "license": "UNLICENSED",
